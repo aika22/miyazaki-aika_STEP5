@@ -1,0 +1,13 @@
+#outputArea {
+    width: 300px;
+    height: 150px;
+    margin-top: 20px;
+    padding: 10px;
+    border: 2px solid #333;
+  }
+
+  /* ハイライト状態 */
+  .highlight {
+    background-color: yellow;
+    border-color: orange;
+  }

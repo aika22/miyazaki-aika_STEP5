@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>テキスト表示</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+     <h2>テキスト入力</h2>
+
+    <!-- テキストボックス -->
+    <input type="text" id="textInput" placeholder="ここに入力">
+    
+    <!-- ボタン -->
+    <button id="showBtn" onclick="displayText(); addRow();">表示</button>
+    <p id="outputArea">ここが表示エリアです</p>
+
+　　<!-- 背景色を変更ボタン -->
+　　<button onclick="changeColor()">背景色を変更</button>
+
+
+
+
+<table id="teble" border="1">
+    <tr>
+    <th>名前</th>
+    <th>操作</th>
+  </tr>
+  <tbody id="tableBody">
+  </tbody>
+</table>
+
+<script src="sample.js"></script>
+</body>
+</html>
+    
