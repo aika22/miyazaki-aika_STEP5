@@ -34,12 +34,7 @@ function addRow(){
   const input = document.getElementById("textInput").value;
   const tbody = document.getElementById("tableBody");
 
-  if (input.trim() === "") {
-    alert("入力値が空です");
-    return;
-  }
-
- 
+  
   const tr = document.createElement("tr");
 
   const tdText = document.createElement("td");
